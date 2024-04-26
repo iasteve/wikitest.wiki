@@ -1,1 +1,8 @@
-Welcome to the wikitest wiki!
+# Welcome to the wikitest wiki!
+
+***
+
+* list
+   * foo
+   * bar
+
